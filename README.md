@@ -24,7 +24,7 @@
 
 ```bash
 # 1. 克隆仓库
-git clone https://github.com/YOUR_USERNAME/desktop-pet.git
+git clone https://github.com/cccc433/desktop-pet.git
 cd desktop-pet
 
 # 2. 安装依赖
